@@ -73,10 +73,10 @@ const AttributeField: FC<Props> = ({
   const selectOptions =
     type === TYPES.LocalizedEnum
       ? options?.map((option) => {
-        return {
-          value: option.value,
-          label: option.label[dataLocale],
-        };
+          return {
+            value: option.value,
+            label: option.label[dataLocale],
+          };
         })
       : options;
 

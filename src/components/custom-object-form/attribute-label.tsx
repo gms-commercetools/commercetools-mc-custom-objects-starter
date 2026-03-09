@@ -27,7 +27,7 @@ const AttributeLabel: FC<Props> = ({ type, title, isRequired, reference }) => {
           hint={
             reference
               ? `${startCase(reference.type)} ${capitalize(
-                reference.by
+                  reference.by
                 )} ${intl.formatMessage(messages.referenceLabel)}`
               : ''
           }
